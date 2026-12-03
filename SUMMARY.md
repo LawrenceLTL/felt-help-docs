@@ -83,6 +83,20 @@
 * [Bar Incentives Report](after-the-game/bar-incentives-report.md)
 * [Players Owing Buy-ins](after-the-game/players-owing-buy-ins.md)
 
+## Cash Games
+
+* [Running a Cash Game in FELT](cash-game-support.md)
+  * [Setting Up Payment Methods](cash-games/setting-up-payment-methods.md)
+  * [Creating a Cash Game](cash-games/creating-a-cash-game.md)
+  * [Inviting Players to a Cash Game](cash-games/inviting-players-to-a-cash-game.md)
+  * [Adding Players on Game Night](cash-games/adding-players-on-game-night.md)
+  * [Buy-ins and Top-ups](cash-games/buy-ins-and-top-ups.md)
+  * [Cashing Out a Player](cash-games/cashing-out-a-player.md)
+  * [Ending the Night](cash-games/ending-the-night.md)
+  * [Credit and Settling Up](cash-games/credit-and-settling-up.md)
+  * [The Night Ledger](cash-games/the-night-ledger.md)
+  * [Table Status](cash-games/table-status.md)
+
 ## MAIN EVENT FEATURES
 
 * [Main Event HQ Dashboard](main-event-features/main-event-hq-dashboard.md)
@@ -108,7 +122,6 @@
 
 ***
 
-* [Cash Game Support](cash-game-support.md)
 * [Re-Entry Games/Tournaments](re-entry-games-tournaments.md)
 * [Bounty Games/Tournaments](bounty-games-tournaments.md)
 * [Virtual Games/Tournaments](virtual-games-tournaments.md)
