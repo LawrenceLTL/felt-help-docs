@@ -1,8 +1,7 @@
 ---
 description: >-
-  When your game ends, results stay private until you're ready to share them.
-  Publish to create a public link, or download a PDF. Once click to email either
-  to the players.
+  Results stay private until you're ready. Publish to create a public link or
+  download a PDF, then email either one to your players.
 ---
 
 # Publishing Results
@@ -21,7 +20,7 @@ Last names are shortened to an initial. "Alice Smith" becomes "Alice S." If a pl
 
 ### Sharing with players
 
-The "Share with Players" dropdown is your hub. Copy link grabs the public URL once results are published. Final Results PDF opens the browser print dialog so you can save or print — available on all tiers, no publish required.
+The "Share with Players" dropdown is your hub. Copy link grabs the public URL once results are published. Final Results PDF opens the browser print dialog so you can save or print. It's available on all tiers, no publish required.
 
 To email results, choose "Send to players." Pick a link to the public page or a PDF attachment. The PDF option works without publishing first. Both arrive with the subject "Final results: \[game name]" and open with "The cards are down." Add a personal note in the optional message field before sending. Emailing requires Home Game or Main Event.
 

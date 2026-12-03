@@ -1,8 +1,7 @@
 ---
 description: >-
-  Walk-up players arrive at your venue after registration closes or after the
-  game starts. Same flow as manually adding a player during open registration,
-  but flagged as walk-ups
+  Walk-ups arrive after registration closes or after the game starts. Same flow
+  as adding a player during open registration, but flagged as walk-ups.
 ---
 
 # Managing Walkup Players

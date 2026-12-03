@@ -20,13 +20,13 @@ The drawer button label changes with clock state: "Start" when paused, "Pause" w
 
 ### Skipping levels
 
-Prev and Next skip between levels. Both restart the destination level from its full configured duration. Prev doesn't resume from where you left off — it rewinds the previous level to the beginning. Next is disabled at the final level if your structure doesn't loop.
+Prev and Next skip between levels. Both restart the destination level from its full configured duration. Prev doesn't resume from where you left off. It rewinds the previous level to the beginning. Next is disabled at the final level if your structure doesn't loop.
 
 Neither button asks for confirmation. The skip fires and the level-change sound plays if sounds are enabled.
 
 ### Adding and subtracting time
 
-The +1m, +2m, and +5m buttons add minutes to the current level. The -1m, -2m, and -5m buttons subtract it. Changes only affect what's left on the clock right now — the rest of your schedule stays exactly as set.
+The +1m, +2m, and +5m buttons add minutes to the current level. The -1m, -2m, and -5m buttons subtract it. Changes only affect what's left on the clock right now. The rest of your schedule stays exactly as set.
 
 The clock won't go below 0:00. Time adjustments push to the spectator clock immediately.
 

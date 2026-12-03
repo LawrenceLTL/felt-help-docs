@@ -1,8 +1,7 @@
 ---
 description: >-
-  Two things need to be in place before you can start: registration must be
-  closed and a blind structure must be linked. Both are checked off on The
-  Floor's game day checklist.
+  Before you can start, registration must be closed and a blind structure
+  linked. Both are checked off on The Floor's game day checklist.
 ---
 
 # Starting Your Game

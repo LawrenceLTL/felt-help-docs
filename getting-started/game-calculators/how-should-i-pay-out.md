@@ -1,8 +1,7 @@
 ---
 description: >-
-  Agree on prize splits before the first hand is dealt. Enter your player count,
-  buy-in, and expected extras and the calculator shows exactly how much each
-  place pays. No login required.
+  Agree on prize splits before the first hand. Enter your player count, buy-in,
+  and expected extras and see what each place pays. No login needed.
 ---
 
 # How Should I Pay Out?

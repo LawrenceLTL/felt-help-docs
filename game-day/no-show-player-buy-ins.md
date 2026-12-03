@@ -1,8 +1,7 @@
 ---
 description: >-
-  You know the one. Sent their Venmo the day you announced then never showed up
-  for the game. When a pre-paid player doesn't show, we make sure their money
-  gets handled.
+  You know the one: they sent their Venmo, then never showed. Record whether you
+  return the buy-in or add it to the prize pool.
 ---
 
 # No Show Player Buy Ins

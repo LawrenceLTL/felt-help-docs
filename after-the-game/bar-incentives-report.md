@@ -1,8 +1,7 @@
 ---
 description: >-
-  A PDF summary of your poker night's venue impact. Player counts, drink and
-  food revenue, prizes awarded, attendance. Everything a bar manager wants to
-  see. Home Game and Main Event only.
+  A PDF summary of your night's venue impact: player counts, drink and food
+  revenue, prizes awarded, and attendance. Home Game and Main Event only.
 ---
 
 # Bar Incentives Report

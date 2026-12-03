@@ -1,8 +1,7 @@
 ---
 description: >-
-  Run the same game every week? Duplicate any past or finished game and all your
-  settings carry over. No players, no results. Just a clean copy ready for a new
-  night.
+  Run the same game every week? Duplicate any past game and your settings carry
+  over, with no players and no results, ready for a new night.
 ---
 
 # Duplicating a Game

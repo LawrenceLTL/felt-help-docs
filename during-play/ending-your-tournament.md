@@ -1,8 +1,7 @@
 ---
 description: >-
-  Play it down to one winner. When one player is left, the End Tournament button
-  pulses amber. Tap it, confirm, and you're done. Everything from there happens
-  on the Results page.
+  Play down to one winner, tap End Tournament when it pulses amber, and confirm.
+  Everything after that happens on the Results page.
 ---
 
 # Ending your Tournament
@@ -29,7 +28,7 @@ Results don't go out on their own. When you're ready, tap "Publish" to create a 
 
 Open the "Share with Players" dropdown for your options. All sharing features require Home Game or Main Event.
 
-Copy link copies the public URL to your clipboard once results are published. Final Results PDF opens the browser print dialog to save or print the full results layout. Send to players emails everyone who played with an email on file — choose between a link to the public page or a PDF attachment. Bar Incentives Report generates a venue revenue summary for bar poker hosts.
+Copy link copies the public URL to your clipboard once results are published. Final Results PDF opens the browser print dialog to save or print the full results layout. Send to players emails everyone who played with an email on file. Choose between a link to the public page or a PDF attachment. Bar Incentives Report generates a venue revenue summary for bar poker hosts.
 
 ### Editing final standings
 

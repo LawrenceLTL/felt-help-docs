@@ -28,7 +28,7 @@ When creating a game, open the Bonus Chips section and click the Type dropdown o
 
 **"I want to update a saved bonus with a new amount":** Add a bonus row with the same label and your new amount, then click the bookmark. It overwrites the saved version.
 
-**"Can I delete a saved bonus?":** Not currently. Just ignore ones you don't need — they won't affect your games unless you pick them.
+**"Can I delete a saved bonus?":** Not currently. Just ignore ones you don't need. They won't affect your games unless you pick them.
 
 **"I saved a bonus with a cap but it doesn't fill in":** Caps don't save. Set them per game.
 

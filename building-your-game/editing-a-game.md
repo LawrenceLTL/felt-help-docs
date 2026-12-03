@@ -1,8 +1,7 @@
 ---
 description: >-
-  Change any game detail after you create it. Name, date, venue, buy-in, blind
-  structure, rebuys, payouts, house rules. Everything is editable before the
-  game goes live.
+  Change any game detail after you create it: name, date, venue, buy-in, blinds,
+  payouts, house rules. Everything is editable before the game goes live.
 ---
 
 # Editing a Game

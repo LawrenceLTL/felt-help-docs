@@ -1,8 +1,8 @@
 ---
 description: >-
-  Payouts determine how prize money is distributed to winning players. You set
-  payout percentages when you create the game. We track and report all payouts
-  but don't move money (you distribute cash to
+  Payouts set how prize money is split among your winners. You choose the
+  percentages when you create the game. We track the numbers but never move
+  money.
 ---
 
 # Payouts Explained
