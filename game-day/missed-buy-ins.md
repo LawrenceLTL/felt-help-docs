@@ -42,11 +42,11 @@ From the Notification Bell, click Mark Collected to close the entry or Dismiss t
 
 **"The resolution dialog didn't appear when I ended the game":** The dialog only appears if any players had credit extended at game start. Everyone paid upfront? Nothing to resolve.
 
-**"I clicked Skip for now — are those balances saved?":** No. Skipping records nothing. The Outstanding Buy-ins card on your Results page stays visible. Tap it to come back and mark players Still Owed.
+**"I clicked Skip for now. Are those balances saved?":** No. Skipping records nothing. The Outstanding Buy-ins card on your Results page stays visible. Tap it to come back and mark players Still Owed.
 
 **"Nothing is showing in my Notification Bell":** Bell notifications appear roughly 24 hours after the game ends. Check back the next day.
 
-**"A player owes from multiple games — where do I see the total?":** Open My Players, find the player, and tap their balance. The Player Balance Dialog shows a lifetime total and per-game breakdown.
+**"A player owes from multiple games. Where do I see the total?":** Open My Players, find the player, and tap their balance. The Player Balance Dialog shows a lifetime total and per-game breakdown.
 
 **"Can I send a reminder on Free or Home Game?":** No. Balance tracking and reminders are Main Event only. Collect outstanding buy-ins directly.
 

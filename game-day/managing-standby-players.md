@@ -1,8 +1,7 @@
 ---
 description: >-
-  A standby player is on your waitlist and physically at the venue. Checked in,
-  ready to play, no confirmed seat yet. Waitlisted = in line. Standby = at the
-  door.
+  Standby players are on your waitlist and at the venue, checked in with no
+  confirmed seat yet. Waitlisted means in line. Standby means at the door.
 ---
 
 # Managing Standby Players
@@ -19,7 +18,7 @@ Waitlist off and game full? The portal blocks new registration entirely.
 
 Standby players appear in a dedicated section in your player list on The Floor. Each row shows their name, queue position, and an action button. On The Floor the section is highlighted in amber and marked "Needs attention."
 
-<figure><img src="../.gitbook/assets/Screenshot 2026-07-05 at 3.17.30 PM.png" alt="FELT Floor player list showing 8 checked-in players, 1 standby player,  and 1 waitlisted player. Checked-in players show green &#x22;Checked In&#x22; and  &#x22;Buy-in&#x22; badges. The Standby section is highlighted in amber with a  &#x22;Needs attention&#x22; label — Beth Gibbons appears here with Promote and  Checked In buttons. Grace Jones appears in the Waitlist section with  Promote and Check In buttons. Add Player dropdown sits in the top right."><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Screenshot 2026-07-05 at 3.17.30 PM.png" alt="FELT Floor player list showing 8 checked-in players, 1 standby player,  and 1 waitlisted player. Checked-in players show green &#x22;Checked In&#x22; and  &#x22;Buy-in&#x22; badges. The Standby section is highlighted in amber with a  &#x22;Needs attention&#x22; label. Beth Gibbons appears here with Promote and  Checked In buttons. Grace Jones appears in the Waitlist section with  Promote and Check In buttons. Add Player dropdown sits in the top right."><figcaption></figcaption></figure>
 
 ### Seating a standby player
 

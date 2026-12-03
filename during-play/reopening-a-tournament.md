@@ -1,7 +1,7 @@
 ---
 description: >-
-  Game started too soon, ended too early, or something needs fixing? Hey, we all
-  make mistakes. Reopen a finished tournament from the Registration Dashboard.
+  Game ended too early or something needs fixing? Reopen a finished tournament
+  from the Registration Dashboard. We all make mistakes.
 ---
 
 # Reopening a Tournament
@@ -22,7 +22,7 @@ Need to bring back a player who busted before you ended? Open their Player Actio
 
 Full reset. All eliminations deleted, every player back to pre-game status, rebuys and add-ons cleared, chip counts restored when players re-check-in, clock back to Level 1. Published results come down. Stats from the previous run are reversed.
 
-You'll see a warning before confirming — this can't be undone. Players don't need to re-register. They're still on the roster but everyone checks in again before you start. Walk-ups from the original game stay on the roster too.
+You'll see a warning before confirming that this can't be undone. Players don't need to re-register. They're still on the roster but everyone checks in again before you start. Walk-ups from the original game stay on the roster too.
 
 ### Resume or Start Fresh?
 

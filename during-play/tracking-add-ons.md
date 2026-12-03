@@ -1,8 +1,7 @@
 ---
 description: >-
-  Add-ons give every player a chance to purchase extra chips at the first break.
-  Unlike rebuys, add-ons are available to all active players regardless of chip
-  count.
+  Add-ons let every active player buy extra chips at the first break. Unlike
+  rebuys, they're open to everyone regardless of chip count.
 ---
 
 # Tracking Add-ons

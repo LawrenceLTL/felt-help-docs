@@ -41,7 +41,7 @@ When a player releases their seat, the spot is offered to the next person on you
 
 **"Can I add players after the game starts?":** Yes. Use "Add Walk-up Player" on The Floor. They join as active players with a starting stack and can exceed your max-players limit.
 
-**"A player cancelled themselves — how do I know?":** You won't get a notification. Check your Registration Dashboard for updated counts. The next waitlisted player gets the spot.
+**"A player cancelled themselves. How do I know?":** You won't get a notification. Check your Registration Dashboard for updated counts. The next waitlisted player gets the spot.
 
 **"Can I save a walk-up to my player list?":** Add an email in the add dialog and check "Add to my player database for future games." Requires Home Game or above.
 

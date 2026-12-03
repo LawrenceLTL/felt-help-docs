@@ -1,8 +1,7 @@
 ---
 description: >-
-  Three free tools to plan your game before you build it. No login required to
-  run the calculations. You only need an account to save a structure or create a
-  game from the results.
+  Three free tools to plan your game before you build it. No login needed to
+  calculate, and an account only to save a structure or create a game.
 ---
 
 # Game Calculators

@@ -1,8 +1,7 @@
 ---
 description: >-
-  Running a multi-table event but only want to track the final table in FELT?
-  Play out your preliminary tables as you normally would, then when the final
-  table is set use this feature.
+  Running a multi-table event but only tracking the final table in FELT? Play
+  out your early tables as usual, then use this feature once it's set.
 ---
 
 # Skip to Final Table

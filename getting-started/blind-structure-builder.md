@@ -48,7 +48,7 @@ The Builder doesn't support mid-game edits. To change your structure during a li
 
 **"My chip breakdown is showing in red":** The per-denomination counts no longer add up to your starting stack. Adjust the counts manually or tap Recalculate to reset.
 
-**"I clicked Launch Timer but didn't save first — is my structure gone?":** Launch Timer writes to your browser only. If you didn't save first, the structure isn't on your account. Rebuild it and save before launching next time.
+**"I clicked Launch Timer but didn't save first. Is my structure gone?":** Launch Timer writes to your browser only. If you didn't save first, the structure isn't on your account. Rebuild it and save before launching next time.
 
 **"What does 'Invite Your Friends' do?":** It creates a real tournament from this structure and opens its registration share dialog. On a free account this uses your game slot. Make sure you're ready to run an actual game before tapping it.
 

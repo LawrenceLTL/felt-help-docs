@@ -1,8 +1,7 @@
 ---
 description: >-
   FELT's tournament clock runs your blind schedule, keeps everyone in sync, and
-  streams live to players' phones. The clock and blind structure builder are
-  always free with no subscription needed.
+  streams live to players' phones. The clock and blind builder are always free.
 ---
 
 # Tournament Clock Basics
