@@ -95,8 +95,6 @@
 * [Dealer Access](main-event-features/dealer-access.md)
 * [Missed Buy-in Tracking](main-event-features/missed-buy-in-tracking.md)
 * [Multi-Device Sync](main-event-features/multi-device-sync.md)
-* [SMS Notifications (Coming Soon)](main-event-features/sms-notifications-coming-soon.md)
-* [TD Floor Assistant (Coming Soon)](main-event-features/td-floor-assistant-coming-soon.md)
 
 ## Tier Guides
 
