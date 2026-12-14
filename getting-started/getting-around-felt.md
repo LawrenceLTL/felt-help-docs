@@ -51,6 +51,8 @@ On game day, The Floor is your live game command center. Check players in, colle
 
 Once the game has started, a compact clock strip pinned at the top shows current blinds and time remaining, with live stats, payout breakdown, and your player list below. Click on the "Clock" icon to open a full screen clock in a new window.
 
+In a cash game, The Floor shows four tiles: Seated, In chips, Cash on hand, and Credit owed. Each seated player's row has Top-up and Cash out buttons. Table status opens a display of the game for a TV or second device, showing the stakes, seats, and times.
+
 <figure><img src="../.gitbook/assets/Screenshot 2026-07-03 at 12.13.18 PM.png" alt=""><figcaption></figcaption></figure>
 
 ### Key FELT elements

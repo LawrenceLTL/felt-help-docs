@@ -27,6 +27,8 @@ Before the game starts, tap any player name on the Registration Dashboard and ch
 
 Once the game is live, you can't remove or cancel players. Use Bust Out to eliminate a player from the tournament, or Leave Game to pull an active player out with options for their chips. If any no-show players pre-paid their buy-in, handle them through the no-show buy-in flow at game start.
 
+The player lists on the Registration Dashboard stop updating once a game is live, and that includes cash games. Anything that happens after the start, like a no-show or a cash-out, is handled on The Floor.
+
 ### Player self-cancellation
 
 Players can release their own seat before the game starts by opening the Manage Registration link from their confirmation email. They tap "Release my seat," confirm, and see "Seat released." Waitlisted players tap "Remove me from the waitlist" instead.

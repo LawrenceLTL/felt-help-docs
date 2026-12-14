@@ -27,6 +27,10 @@ Click "Start from Scratch" in the preset picker and your defaults pre-fill. You'
 
 Pick a preset or template instead? Those settings take priority and your defaults won't apply. Defaults only kick in when starting from scratch.
 
+### Cash game settings
+
+Your saved venue, series name, and house rules fill in cash games too. On the Home Game tier and Main Event tier, Settings also holds your cash game payment methods and Time to get here, which sets how long an offered player has to reach the table. Coming soon: Settings will save your blinds and buy-in as cash defaults.
+
 ### Changing or clearing defaults
 
 Go to Account → Settings, update what you want, and click Save Settings. To clear a default, delete the value from that field and save.

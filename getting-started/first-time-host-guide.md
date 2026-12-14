@@ -30,6 +30,8 @@ Review final standings and prize breakdown on the Results page. Tap Publish, the
 
 ### Common issues
 
+**"Can I run a cash game instead?":** Yes. In Start a New Game, choose Cash Game, then set your stakes, buy-in range, and Max Players. On game night, The Floor tracks buy-ins, top-ups, and cash-outs.
+
 **"I don't know which blind structure to use":** Start with the Standard preset. If you have a target end time, the Duration Calculator builds a structure designed to finish close to when you want. Actual game length depends on how fast players bust out.
 
 **"How do I get players to register?":** Share the registration link or QR code from your Registration Dashboard. Players click, fill in their name and email, and show up on your registered players list. Home Game and Main Event hosts get them added to My Players too.

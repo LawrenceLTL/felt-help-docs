@@ -31,6 +31,12 @@ description: >-
 
 ### C
 
+**Cash game** - A game where players buy chips for money and can cash out at any time. FELT tracks every buy-in, top-up, and cash-out on The Floor, with its payment type.
+
+**Cash on hand** - The physical cash in your box during a cash game. Shown as a tile on The Floor.
+
+**Cash out** - Recording what a cash game player's chips are worth when they leave, and how you paid them.
+
 **Cancelled** - Game status when the host has cancelled the tournament. Registered players receive a cancellation notification.
 
 **Charity withholding** - A percentage of gross cash set aside for charity before payouts are calculated. Configured in the game builder and applied to all buy-ins, rebuys, and add-ons.
@@ -38,6 +44,8 @@ description: >-
 **Check-In Portal** - A shared page displayed on a tablet at the venue. Players search for their name and tap to check themselves in. Access it from the Registration Dashboard.
 
 **Checked-in** - Player status confirming they are physically present at the venue and have been checked in, either by the host or through the Check-In Portal.
+
+**Credit** - A cash game payment type that lets a player buy chips now and pay later. FELT keeps a running count of what each player owes.
 
 **Compact clock strip** - A condensed tournament clock pinned at the top of The Floor during live play. Shows current blinds, time remaining, and a link to the full-screen Clock page.
 
@@ -161,6 +169,8 @@ description: >-
 
 **Saved bonuses** - Pre-configured bonus chip settings you can reuse across multiple games. Managed in the game builder.
 
+**Settle up** - The step at the end of a cash game that shows who owes whom.
+
 **Spectator clock** - The full-screen tournament clock players access by scanning a QR code. Shows current blinds and time remaining from their seats. No account or app required.
 
 **Standby** - Player status when on the waitlist and physically present at the venue, waiting for a seat to open.
@@ -170,6 +180,10 @@ description: >-
 ***
 
 ### T
+
+**Table status** - A display of your cash game for a TV or second device. Shows the stakes, how many players are seated and waiting, and the start and last-hand times. It never shows money.
+
+**Top-up** - Chips a seated cash game player adds after their buy-in.
 
 **Tournament preset** - A pre-built blind structure template. FELT includes Standard and Turbo presets. Hosts can also create and save custom presets.
 
@@ -184,3 +198,5 @@ description: >-
 **Waitlisted** - Player status when a player is in the queue waiting for a seat.
 
 **Walk-up** - A player who arrives at the venue without pre-registering and is added to the game on-site from The Floor.
+
+**Write off** - A small difference in a cash game's count that everyone agrees to let go, so the night can close. It never changes what a player owes.
