@@ -11,6 +11,8 @@ description: >-
 
 ### What is the waitlist?
 
+This article covers the tournament waitlist. Cash games keep their own waitlist, which is always on, and you send seat offers from The Floor.
+
 Queue for players who register after your game reaches max players. Waitlisted players are registered but don't have a confirmed seat. Someone cancels or you remove them? Next player in line gets an email to claim the seat.
 
 ### How to enable it

@@ -19,6 +19,8 @@ Run the tournament clock from your phone or laptop. Players sync their devices t
 
 Game ends, publish the results and everyone who played gets final standings by email, as a link or a PDF. Main Event hosts get a Player Portal where players can log in and see their stats, history, and winnings across every game they've ever played.
 
+FELT runs cash games too. Set your stakes and buy-in range, record buy-ins, top-ups, and cash-outs on The Floor, and FELT works out who owes whom at the end of the night. When you're done, send each player their own results by email.
+
 ### Who uses FELT
 
 **Home game hosts** running regular games with a rotating cast of regulars, new players, or both. Build your player database and track stats across games: who cashes most, who shows up consistently, who doesn't, and lifetime winnings.
@@ -28,6 +30,8 @@ Game ends, publish the results and everyone who played gets final standings by e
 **Bar poker organizers** running weekly social poker nights with bonus chips and donated prizes. Unlimited bonus windows, generate a Bar Incentives Report for the venue, and run an automated waitlist with 24-hour seat offers when someone cancels.
 
 **Charity event hosts** running one-off fundraisers. Collect buy-ins, track add-ons, withhold charity donations from the prize pool, and generate a PDF results report showing exactly where the money went.
+
+**Cash game hosts** running a regular table where players come and go all night. Track every buy-in and cash-out by payment type, keep a waitlist for open seats, and see who owes whom when the night ends.
 
 **First-timers and occasional hosts** running a game for friends or a special event. No spreadsheets, no complicated setup. Share a link, players register themselves, run the clock from your phone.
 

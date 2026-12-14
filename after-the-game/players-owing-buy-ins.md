@@ -11,6 +11,8 @@ description: >-
 
 ### How a player ends up owing
 
+This article covers tournaments. In a cash game, Credit is a payment type you choose when you record a buy-in, and FELT takes what a player owes off their cash-out first.
+
 Most of the time, buy-ins are collected before the game starts. Players pay, you tap the buy-in button on their row, and the prize pool is accurate before the first hand is dealt.
 
 But poker nights are social. Someone forgot cash, someone says "I'll Venmo you after," a regular shows up and you trust them to square up. That's what Extend Credit is for. When you seat a player without collecting cash, choose Extend Credit and their buy-in goes into the prize pool. Collect the money when it comes through. We track who owes what so nothing slips through.

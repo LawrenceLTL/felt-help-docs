@@ -16,6 +16,8 @@ Go to My Games and click "Create Game." You'll land on the preset picker. Choose
 
 <figure><img src="../.gitbook/assets/Screenshot 2026-07-03 at 12.42.20 PM.png" alt="" width="375"><figcaption></figcaption></figure>
 
+Running a cash game? Choose Cash Game in Start a New Game and fill in your stakes, buy-in range, and Max Players on one form.
+
 ### Fill in your game details
 
 Name, date, and max players are required. If you set a buy-in, you'll also need a payout structure that totals 100%. Everything else, location, starting stack, bonuses, is optional and can be added or changed later.
