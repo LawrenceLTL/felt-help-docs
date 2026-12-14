@@ -53,7 +53,7 @@ FELT runs cash games too. Set your stakes and buy-in range, record buy-ins, top-
 
 **Home Game:** 3 games per month, 24 players per game, unlocked player database with waitlist manager, player stats, publishable final results, and bulk invites from your roster.
 
-**Main Event:** Unlimited games, unlimited players, SMS notifications, missed buy-in tracking, Player Portals so your players can view their own stats, and premium tools for professional hosts and larger events.
+**Main Event:** Unlimited games, no player limit, missed buy-in tracking, Player Portals so your players can view their own stats, and premium tools for professional hosts and larger events.
 
 ### Common issues
 

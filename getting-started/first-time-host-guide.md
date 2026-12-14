@@ -40,7 +40,7 @@ Review final standings and prize breakdown on the Results page. Tap Publish, the
 
 **"Do I need to buy anything?":** A free account gets you 1 game per month with the full tournament clock, registration, and on-screen results. You'll need poker chips. Use the Chip Calculator to see how many.
 
-**"What's the difference between Free, Home Game, and Main Event?":** Free is 1 game per month, up to 10 players. Home Game is 3 games per month, 24 players, unlocked player database, automated waitlist, and more. Main Event is unlimited games, unlimited players, and premium tools for larger events. [See all plan features here.](https://www.onthefelt.app/plans)
+**"What's the difference between Free, Home Game, and Main Event?":** Free is 1 game per month, up to 10 players. Home Game is 3 games per month, 24 players, unlocked player database, automated waitlist, and more. Main Event is unlimited games, no player limit (you still enter a Max Players number), and premium tools for larger events. [See all plan features here.](https://www.onthefelt.app/plans)
 
 ### Related articles
 

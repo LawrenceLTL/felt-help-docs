@@ -111,7 +111,7 @@ description: >-
 
 **Main Event HQ** - The home base dashboard for Main Event tier hosts. Shows upcoming games, recent player activity, top players, and a game calendar.
 
-**Main Event tier** - FELT subscription level with unlimited games, unlimited players, SMS notifications, missed buy-in tracking, and Player Portals.
+**Main Event tier** - FELT subscription level with unlimited games, no player limit, missed buy-in tracking, and Player Portals. Max Players still needs a number on every tier.
 
 **Manual promotion** - When the host selects a specific waitlisted player and seats them immediately, bypassing the 24-hour claim flow.
 
